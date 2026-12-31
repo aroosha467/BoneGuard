@@ -1,0 +1,11 @@
+               precision    recall  f1-score   support
+
+    Fractured       0.89      0.99      0.94       160
+Not Fractured       1.00      0.91      0.95       228
+
+     accuracy                           0.95       388
+    macro avg       0.94      0.95      0.94       388
+ weighted avg       0.95      0.95      0.95       388
+
+Test Accuracy: 94.59%
+Test Loss: 0.1683

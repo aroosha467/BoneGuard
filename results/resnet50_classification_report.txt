@@ -1,0 +1,8 @@
+               precision    recall  f1-score   support
+
+    fractured     0.9740    0.9375    0.9554       160
+not fractured     0.9573    0.9825    0.9697       228
+
+     accuracy                         0.9639       388
+    macro avg     0.9656    0.9600    0.9626       388
+ weighted avg     0.9642    0.9639    0.9638       388
